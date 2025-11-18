@@ -531,17 +531,20 @@ body {
 
 .social-links {
     display: flex;
-    gap: 20px;
+    gap: 15px;
     margin-top: 30px;
+    flex-wrap: wrap;
 }
 
 .social-link {
     color: var(--text-light);
     text-decoration: none;
-    padding: 10px 25px;
+    padding: 10px 20px;
     border: 2px solid var(--accent-color);
     border-radius: 30px;
     transition: all 0.3s ease;
+    font-size: 0.95rem;
+    white-space: nowrap;
 }
 
 .social-link:hover {
@@ -739,6 +742,32 @@ body {
     .btn-primary.large {
         padding: 15px 35px;
         font-size: 1.1rem;
+    }
+
+    .contact {
+        padding: 60px 0;
+    }
+
+    .contact-info h3 {
+        font-size: 1.5rem;
+    }
+
+    .contact-item {
+        font-size: 1rem;
+    }
+
+    .social-links {
+        gap: 10px;
+        justify-content: center;
+    }
+
+    .social-link {
+        padding: 8px 15px;
+        font-size: 0.85rem;
+    }
+
+    .contact-form {
+        padding: 25px;
     }
 }
 
